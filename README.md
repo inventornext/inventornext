@@ -14,6 +14,16 @@ PhD researcher in Electrical Engineering at **IIT Kharagpur**, working on smart 
 ### 📚 Research areas
 Smart Grid · Microgrids · Metaheuristic Optimization · Blockchain Energy Markets · EV Charging
 
+### 📄 Research pipeline
+| Work | Venue | Status |
+|---|---|---|
+| [Droop Parameter-Based Economic Dispatch for Islanded Microgrid Considering Demand Response](https://doi.org/10.1080/01430750.2024.2305326) · [code](https://github.com/inventornext/Droop-Parameter-Based-Economic-Dispatch-Microgrid-DR) | Int. J. Ambient Energy | ![Published](https://img.shields.io/badge/-Published%202024-2da44e) |
+| End-to-End Blockchain-Enabled Peer-to-Peer Energy Trading with Storage, Utility Fallback, and Grid Impact Analysis | Sustainable Energy, Grids and Networks | ![Under review](https://img.shields.io/badge/-Revision%20under%20review-d4a72c) |
+| Decentralized EV charging coordination with closed-form locational congestion pricing (PDCC-CS-EV) | To be announced | ![Under review](https://img.shields.io/badge/-Revision%20under%20review-d4a72c) |
+| Physically Anonymous Electricity (PAE) | IEEE Transactions on Smart Grid | ![Under review](https://img.shields.io/badge/-Under%20review-d4a72c) |
+
+<sub>Code for papers under review will be released on publication.</sub>
+
 ### 🛠 Tech
 Python · NumPy · ReportLab · LaTeX · MATLAB
 
